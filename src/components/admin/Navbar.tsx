@@ -28,14 +28,14 @@ const Navbar = ({ onMenuToggle }: NavbarProps) => {
             <div className="flex items-center  gap-4">
 
                 {/* Search */}
-                <div className="flex items-center gap-2 bg-gray-100 rounded-lg px-3 py-2 w-48 md:w-64 xl:w-96">
+                <div className="flex items-center gap-2 bg-gray-100 rounded-lg px-3 py-2 w-40 sm:w-48 md:w-64 xl:w-96">
                     <IoSearchOutline className="text-gray-400 text-base shrink-0" />
                     <input
                         type="text"
                         placeholder="Search by Cargo, Shipping..."
                         className="bg-transparent text-sm text-gray-600 placeholder-gray-400 outline-none w-full"
                     />
-                    <span className="text-[10px] text-gray-400 border border-gray-300 rounded px-1 py-0.5 font-mono shrink-0">⌘K</span>
+                    <span className="text-[10px] text-gray-400 border border-gray-300 rounded px-1 py-0.5 font-mono shrink-0">⌘ K</span>
                 </div>
 
                 {/* Notification Bell */}
